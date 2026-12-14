@@ -1,5 +1,5 @@
 {
-  "trained_at": "2026-12-06T19:46:15.953347+00:00",
+  "trained_at": "2026-12-14T03:04:17.780614+00:00",
   "tickers_used": [
     "AAPL",
     "MSFT",
@@ -56,24 +56,24 @@
   "n_test_samples": 4420,
   "period": "2y",
   "synthetic": false,
-  "residual_std": 2.330165606123206,
+  "residual_std": 2.2951638041452203,
   "feature_importances": {
-    "momentum_5_20": 0.0998,
-    "momentum_10_50": 0.1313,
-    "rsi_14": 0.07,
-    "macd": 0.0477,
-    "macd_signal": 0.0448,
-    "volatility_10": 0.1281,
-    "volume_trend": 0.0755,
-    "return_1d": 0.1913,
-    "return_5d": 0.187,
-    "heuristic_pred_pct": 0.0228,
-    "heuristic_confidence": 0.0018
+    "momentum_5_20": 0.1092,
+    "momentum_10_50": 0.1031,
+    "rsi_14": 0.0851,
+    "macd": 0.0635,
+    "macd_signal": 0.0547,
+    "volatility_10": 0.1406,
+    "volume_trend": 0.0528,
+    "return_1d": 0.1685,
+    "return_5d": 0.1868,
+    "heuristic_pred_pct": 0.0272,
+    "heuristic_confidence": 0.0086
   },
   "holdout_metrics": {
-    "ml_mae": 1.5477,
-    "ml_hit_rate": 51.1,
-    "heuristic_mae": 2.1033,
-    "heuristic_hit_rate": 49.0
+    "ml_mae": 1.5352,
+    "ml_hit_rate": 50.6,
+    "heuristic_mae": 2.0737,
+    "heuristic_hit_rate": 49.2
   }
 }
